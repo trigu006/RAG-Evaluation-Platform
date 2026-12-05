@@ -36,7 +36,7 @@ def test_run_rag_evaluations_success(monkeypatch):
 
     # Replace the semantic_answer_sufficiency_at_k function with the fake one to avoid dependency on the embedding model and threshold
     monkeypatch.setattr(
-        'src.enterprise_policy_rag.orchestration.run_rag_evaluations.semantic_answer_sufficiency_at_k',
+        'src.enterprise_policy_rag.orchestration.run_rag_evaluations.semantic_answer_sufficiency_at_k_',
         fake_semantic_answer_sufficiency_at_k_
         )
 
