@@ -54,3 +54,14 @@ def test_generator_correctness_failure():
     }
 
     assert classify_failures(result) == "generator_correctness_failure"
+
+def test_success():
+    result = {
+        "expected_answerable": True,
+        "predicted_answerable": True,
+        "hit_at_k_score": 1,
+        "human_faithfulness": 2,
+        "human_correctness": 2,
+    }
+
+    assert classify_failures(result) == "success"
