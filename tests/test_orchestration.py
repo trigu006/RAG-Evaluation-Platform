@@ -5,7 +5,7 @@ from src.enterprise_policy_rag.orchestration.run_rag_evaluations import run_rag_
 class FakeRetriever:
     def invoke(self, question):
         return [
-            Document(id='test_id', metadata={'section_title': 'Test Section', 'document_title': 'Test Document'}, page_content='Test content')
+            Document(id='15848c48-c624-47aa-97e0-ae4958e7f38f', metadata={'section_title': '3. Sick Time', 'document_title': 'Northstar Analytics, Inc.'}, page_content='## 3. Sick Time  \nFull-time employees receive **six paid sick days per calendar year**.  \nSick time is separate from PTO.')
             ]
 
 def test_run_rag_evaluations_success(monkeypatch):
